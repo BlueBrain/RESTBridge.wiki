@@ -9,6 +9,10 @@ be accessed through a REST interface.
 
 ## Tutorial
 
+### Sequence diagram
+
+![Sequence diagram for events](https://github.com/BlueBrain/RESTBridge/blob/master/doc/images/VWSEventSequenceDiagram.png)
+
 ### HeartBeat event
 
 The heart-beat event is sent on a regular bases to inform the RESTBridge that 
